@@ -1,0 +1,13 @@
+*.db
+*.db.*
+*.sqlite*
+*.sqlite3*
+*.log
+.env
+.chola_secret_key
+.secret*
+backups/
+backup_login/
+__pycache__/
+*.pyc
+*_backup*
