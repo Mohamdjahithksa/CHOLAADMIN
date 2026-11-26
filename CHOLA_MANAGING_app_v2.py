@@ -441,7 +441,7 @@ def oil_report_page():
         ("🕘", "Complete Oil History", "history_page", "history"),
         ("📗", "Excel Export", "export_xlsx", "export"),
     ]
-    visible_items = [(icon, label, endpoint) for icon, label, endpoint, permission in report_items if can(permission)]
+    visible_items = [(icon, label, endpoint) for icon, label, endpoint, permission in report_items if user_can(g.current_user, permission)]
     content = """<div class='card'>
       <div class='report-title'>💧 OIL REPORT</div>
       <div class='report-sub'>ALL OIL OPERATIONS & REPORTS</div>
